@@ -15,5 +15,6 @@ router.post('/userLogin',
     }),
     userController.createSession
 );
+router.post('/sign-up', userAPIController.signUp);
 
 module.exports = router;
