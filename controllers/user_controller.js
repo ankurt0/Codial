@@ -25,12 +25,6 @@ module.exports.update = function (req, res) {
     }
 }
 
-module.exports.signUp = function (req, res) {
-    if (req.isAuthenticated()) {
-        return res.redirect('profile');
-    }
-    return res.render('userSignUp', { title: 'Sign Up' });
-}
 
 module.exports.signIn = function (req, res) {
     if (req.isAuthenticated()) {
