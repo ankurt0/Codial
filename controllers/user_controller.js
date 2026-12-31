@@ -80,7 +80,9 @@ module.exports.signUp = async function (req, res) {
         if (existing) {
             return res.status(409).json({ message: 'User already exists with this email' });
         }
-
+        
+        console.log("check user",existing);
+        
         const user = await User.create({ email, name, password });
 
         return res.status(201).json({
